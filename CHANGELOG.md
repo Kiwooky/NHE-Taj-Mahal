@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.6 (Stereo 1.0.4) — for the MOD beta store
+
+- `mod:brand "NHE"` and `mod:label` in both plugins' TTL, so MOD units show a short brand that fits
+  their 16-character limit (from João at MOD, PR #4).
+- `bin/` is no longer in git (it's in `.gitignore`). It held local builds, and `make install` copied
+  the macOS `nhe-taj-mahal_dsp.dylib` from it into every MOD bundle. `make` recreates `bin/`.
+- Manual rebuilt for the new versions. No change to the sound.
+
 ## 1.0.5 (Stereo 1.0.3) — unreleased
 
 - **User manual** inside both plugins: a 4-page PDF behind MOD's "See documentation" button

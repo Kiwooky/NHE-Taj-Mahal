@@ -13,7 +13,7 @@
 #
 ######################################
 
-NHE_TAJ_MAHAL_VERSION = d7577082eee694ee6ea56cd86525d46b35d8e3ba
+NHE_TAJ_MAHAL_VERSION = 95b057f303b0d3a99cb2d0c62be2beeca6a13b60
 NHE_TAJ_MAHAL_SITE = https://github.com/Kiwooky/NHE-Taj-Mahal.git
 NHE_TAJ_MAHAL_SITE_METHOD = git
 NHE_TAJ_MAHAL_GIT_SUBMODULES = y
